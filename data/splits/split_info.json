@@ -1,0 +1,9 @@
+{
+  "seed": 42,
+  "test_size": 0.2,
+  "target": "market_value_in_eur",
+  "n_total": 50149,
+  "n_target_missing": 8621,
+  "n_train": 33222,
+  "n_test": 8306
+}

@@ -1,0 +1,44 @@
+sütun,tür,karar,not
+player_id,kimlik,at,"Benzersiz kimlik, bilgi taşımaz"
+first_name,metin,at,"İsim, tahmine katkısı yok"
+last_name,metin,at,"İsim, tahmine katkısı yok"
+name,metin,at,"İsim, tahmine katkısı yok"
+last_season,"sayısal (ayrık, aralık)",kullan,Oyuncunun son aktif sezonu
+current_club_id,nominal (kimlik),at/anahtar,"Birleştirme anahtarı; 796 sınıf, doğrudan kullanılmaz"
+player_code,metin,at,URL parçası
+country_of_birth,nominal,kullan,Yüksek kardinalite
+city_of_birth,nominal,at,Çok yüksek kardinalite
+country_of_citizenship,nominal,kullan,202 sınıf
+date_of_birth,tarih,dönüştür,Yaşa çevrilecek
+sub_position,nominal,kullan,13 sınıf; position'ın alt kümesi
+position,nominal,kullan,4 sınıf + 'Missing' etiketi
+foot,nominal (ikili+both),kullan,right / left / both
+height_in_cm,sayısal (oran),kullan,Hatalı değerler var
+contract_expiration_date,tarih,dönüştür,Kalan sözleşme süresine çevrilecek
+agent_name,nominal,dönüştür,Yüksek kardinalite; 'menajeri var mı' bayrağı
+image_url,metin,at,Bilgi taşımaz
+international_caps,"sayısal (oran, sayım)",kullan,%60 civarı eksik
+international_goals,"sayısal (oran, sayım)",kullan,%60 civarı eksik
+current_national_team_id,nominal (kimlik),at/bayrak,Çok eksik; 'milli oyuncu mu' bayrağına çevrilebilir
+url,metin,at,Bilgi taşımaz
+current_club_domestic_competition_id,nominal,kullan,Lig kodu
+current_club_name,nominal,at,current_club_id ile fazlalık
+market_value_in_eur,sayısal (oran),HEDEF,Tahmin edilecek değişken
+highest_market_value_in_eur,sayısal (oran),YASAK,"Hedefle neredeyse aynı bilgi, veri sızıntısı"
+club_code,metin,at,Kulüp URL kodu
+club_name,nominal,at,current_club_name ile fazlalık
+club_domestic_competition_id,nominal,kullan,Lig kodu (oyuncu tablosundaki ile aynı bilgi)
+club_total_market_value,sayısal,at,Tüm değerleri boş
+club_squad_size,"sayısal (oran, sayım)",kullan,Kadro büyüklüğü
+club_average_age,sayısal (oran),kullan,Kadro yaş ortalaması
+club_foreigners_number,"sayısal (oran, sayım)",kullan,Yabancı oyuncu sayısı
+club_foreigners_percentage,sayısal (oran),kullan,Yabancı oyuncu yüzdesi
+club_national_team_players,"sayısal (oran, sayım)",kullan,Milli oyuncu sayısı
+club_stadium_name,metin,at,Bilgi taşımaz
+club_stadium_seats,"sayısal (oran, sayım)",kullan,Stadyum kapasitesi
+club_net_transfer_record,metin (sayısal gömülü),dönüştür,'+€5.90m' gibi; euro sayısına çevrilecek
+club_coach_name,nominal,at,Yüksek kardinalite
+club_last_season,sayısal (ayrık),kullan,Kulüp tablosundaki son sezon
+club_filename,metin,at,Dosya adı
+club_url,metin,at,Bilgi taşımaz
+club_matched,ikili,kullan,Kulüp eşleşme bayrağı

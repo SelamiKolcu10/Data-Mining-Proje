@@ -1,0 +1,10 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+.vscode/
+# Çok büyük dosya: bu projede kullanılmıyor, repoya girmez
+data/raw/appearances.csv
+data/raw/*.zip

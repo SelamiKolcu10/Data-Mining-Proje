@@ -389,3 +389,6 @@ Her grafik slaytında üç satır: **ne gösteriyor / hangi yöntem / ne anlama 
 - `src/dm/io.py` yerine **`loader.py`** kullanıldı (Python'un standart `io` modülüyle karışmasın diye).
 - **Eğitim/test ayrımı Faz 5 yerine Faz 0'da (notebook 00)** yapılıyor; böylece tüm istatistik/görselleştirme analizleri yalnızca eğitim verisi üzerinde yapılabiliyor ve test seti baştan gizli kalıyor.
 - Notebook 01'de tüm istatistikler eğitim verisi üzerinde; veri seti boyutları ve genel tablolar tam veri üzerinden raporlanıyor.
+- Notebook 05'te Deney I için **zorunlu minimum özellik kümesi** `src/dm/config.py` içindeki `BASELINE_FEATURES` listesidir (11 sayısal ölçüm sütunu); eksikler sabit 0 ile doldurulur.
+- Notebook 04 ön işleme öncesi veri kalitesi tablosunu `results/tables/04_veri_kalitesi_once.csv` olarak kaydeder; Faz 9'da aynı ölçütler sonrası için hesaplanıp karşılaştırılır.
+- Deney I (baseline) sonuçları: `results/metrics/E0_deney1_baseline.json` (test R² = 0,189; RMSE = 5,46 milyon €).

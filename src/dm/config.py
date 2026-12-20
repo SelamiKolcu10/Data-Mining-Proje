@@ -32,3 +32,14 @@ def ensure_dirs() -> None:
     """Çıktı klasörleri yoksa oluşturur."""
     for d in (DATA_INTERIM, DATA_SPLITS, DATA_PROCESSED, FIG_DIR, TABLE_DIR, METRIC_DIR):
         d.mkdir(parents=True, exist_ok=True)
+
+
+# Deney I (baseline) için "zorunlu minimum" öznitelik kümesi:
+# yalnızca doğrudan ölçülmüş sayısal sütunlar (kimlikler, metinler, tarihler ve sızıntı riskli
+# `highest_market_value_in_eur` hariç; tamamen boş `club_total_market_value` hariç).
+BASELINE_FEATURES = [
+    "last_season", "height_in_cm", "international_caps", "international_goals",
+    "club_squad_size", "club_average_age", "club_foreigners_number",
+    "club_foreigners_percentage", "club_national_team_players",
+    "club_stadium_seats", "club_last_season",
+]

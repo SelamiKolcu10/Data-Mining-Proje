@@ -46,10 +46,10 @@ Her notebook bir öncekinin çıktısını `data/` klasöründen okur.
 |---|---|---|
 | 00 | Kurulum, birleştirme, eğitim/test ayrımı | ✅ |
 | 01 | Veri tanıma ve istatistiksel analiz | ✅ |
-| 02 | Görselleştirme | ⏳ |
-| 03 | Benzerlik ve uzaklık ölçümleri | ⏳ |
-| 04 | Veri problemleri denetimi | ⏳ |
-| 05 | Deney I (baseline) | ⏳ |
+| 02 | Görselleştirme | ✅ |
+| 03 | Benzerlik ve uzaklık ölçümleri | ✅ |
+| 04 | Veri problemleri denetimi | ✅ |
+| 05 | Deney I (baseline) | ✅ |
 | 06 | Temizleme ve bütünleştirme | ⏳ |
 | 07 | Dönüşüm, normalizasyon, ayrıklaştırma | ⏳ |
 | 08 | İndirgeme, özellik seçimi, PCA | ⏳ |

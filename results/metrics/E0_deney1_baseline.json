@@ -1,0 +1,67 @@
+{
+  "deney": "I (ön işleme öncesi)",
+  "model": "OLS (Multiple Linear Regression)",
+  "ozellikler": [
+    "last_season",
+    "height_in_cm",
+    "international_caps",
+    "international_goals",
+    "club_squad_size",
+    "club_average_age",
+    "club_foreigners_number",
+    "club_foreigners_percentage",
+    "club_national_team_players",
+    "club_stadium_seats",
+    "club_last_season"
+  ],
+  "doldurma": "sabit 0 (zorunlu minimum)",
+  "n_train": 33222,
+  "n_test": 8306,
+  "train": {
+    "MAE": 2062571.2526719177,
+    "MSE": 27501643160221.13,
+    "RMSE": 5244200.90769043,
+    "R2": 0.1829495918219156
+  },
+  "test": {
+    "MAE": 2099690.048530067,
+    "MSE": 29787669203384.46,
+    "RMSE": 5457808.095140801,
+    "R2": 0.1891261578196075
+  },
+  "referans_ortalama_test": {
+    "MAE": 2044672.8673697913,
+    "MSE": 36736458517637.97,
+    "RMSE": 6061060.840945087,
+    "R2": -3.2364496418413324e-05
+  },
+  "referans_medyan_test": {
+    "MAE": 1411625.331085962,
+    "MSE": 38332039266795.086,
+    "RMSE": 6191287.367486271,
+    "R2": -0.043466937498561675
+  },
+  "egitim_suresi_sn_medyan": 0.00424030949994858,
+  "negatif_tahmin_test": 2200,
+  "cv5": {
+    "rmse_ort": 5229626.487011151,
+    "r2_ort": 0.18085634399328313,
+    "r2_std": 0.013861206452326776
+  },
+  "baseline_B_listwise": {
+    "n_train": 10380,
+    "n_test_ortak": 2599,
+    "test_B": {
+      "MAE": 4249494.154914659,
+      "MSE": 79142762908192.2,
+      "RMSE": 8896221.833351066,
+      "R2": 0.25543485852004877
+    },
+    "test_A_ayni_altkume": {
+      "MAE": 3699248.272781971,
+      "MSE": 86790161226264.94,
+      "RMSE": 9316123.723215839,
+      "R2": 0.1834890987131218
+    }
+  }
+}

@@ -1,0 +1,21 @@
+problem,kanıt (bu notebook'ta hesaplandı),çözüm yöntemi,faz
+Eksik hedef değer,8621 oyuncu (%17.2),Satır çıkarma (zorunlu minimum; iki deneyde de aynı),Faz 5
+Eksik özellik değerleri,"33 sütunda eksik; en çok: club_total_market_value %100, current_national_team_id %93, international_goals %61","Eksiklik mekanizması analizi, doldurma yöntemleri karşılaştırması (ortalama/medyan/mod/KNN), eksik bayrağı",Faz 6
+Rastgele olmayan eksiklik (MAR/MNAR),"Eksik iken değer medyanı farklı (bölüm 1.1, Mann-Whitney)",'Eksik mi?' bayrağı özelliği,Faz 6–7
+Hatalı boy girişleri,"13 oyuncu boy <150/>210 cm (bunların 13'i <100 cm, yani imkânsız)",Mantık kuralı → NaN → doldurma; IQR/Z-Score,Faz 6
+Etiket olarak gömülü eksik,position='Missing': 586 oyuncu,"NaN'a çevirme, doldurma/ayrı kategori",Faz 6
+Kulüp tablosunda yer tutucu sıfırlar,"kadro=0: 1938, yaş ort.=0: 148, stadyum=0: 49 oyuncu","Sıfır → NaN, doldurma",Faz 6
+Birleştirmede eşleşmeyen kulüp,2986 oyuncu (1059 farklı kulüp kimliği),"Left join + 'kulüpsüz' bayrağı, kulüp özelliklerini doldurma",Faz 6
+Aşırı çarpık hedef,çarpıklık = 11.6,Log dönüşümü (Box-Cox/Yeo-Johnson karşılaştırması),Faz 7
+Aykırı değerler,"hedef: IQR 4618, |Z|>3 527; log hedefte IQR 808",IQR / Z-Score / kümeleme tabanlı; winsorize; log dönüşümü,Faz 6–7
+Tutarsız format / ölçü birimi,"net_transfer_record metin, 5 farklı desen, k ve m birimleri karışık; tarihler metin",Ayrıştırma + euroya çevirme; tarihten yaş/kalan sözleşme,Faz 6–7
+Mantıksal tutarsızlıklar,milli maç=0 iken gol>0: 0; sözleşmesi bitmiş ama aktif: 343; lig kodu uyuşmazlığı: 0,Kural tabanlı düzeltme / NaN,Faz 6
+Birleştirme tutarlılığı (valuations),Son değerleme = players değeri: %100.0,Çelişki analizi; değerleme geçmişi özellik olarak kullanılmaz (sızıntı),Faz 6
+Fazlalık özellikler,position↔sub_position V=1.00; club_id↔club_name birebir=True,Korelasyon/Cramér's V/VIF ile eleme,"Faz 6, 8"
+Sızıntı riski,"highest_market_value ↔ hedef Spearman=0.70, %30'inde aynı",Modelden çıkarma (yasak özellik),Faz 5+
+Gereksiz özellikler,"18 sütun bilgi taşımıyor (kimlik, URL, isim, boş sütun)",Özellik çıkarma (irrelevant attribute removal),"Faz 6, 8"
+Yüksek kardinalite,"vatandaşlık 202, menajer 3954, doğum şehri 12335 sınıf","Frekans/hedef encoding, gruplama (concept hierarchy)",Faz 7
+Dengesiz dağılımlar,pozisyon oranı 2.9:1; ayak (right/both) 17:1,Raporlama; regresyonda tabakalama/ağırlık tartışması,Faz 7
+Tekrarlanan kayıtlar,"aynı satır 0, aynı (isim, doğum) 1",Kontrol; veri seti tekrardan neredeyse arınmış (dürüstçe raporlanır),Faz 6
+Çok kaynaklı veri,"3 tablo (players, clubs, player_valuations)","Şema bütünleştirme, entity identification",Faz 6
+Farklı veri türleri,"sayısal, kategorik, tarih, metin, ikili","Encoding, dönüşüm, Gower uzaklığı",Faz 7

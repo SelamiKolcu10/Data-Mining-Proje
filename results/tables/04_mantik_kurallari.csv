@@ -1,0 +1,13 @@
+,sayı,oran %
+boy < 150 veya > 210 cm,13,0.025922750204390915
+boy < 100 cm (insan boyu olamaz),13,0.025922750204390915
+yaş < 15 veya > 50,91,0.1814592514307364
+doğum tarihi eksik,49,0.09770882769347344
+position = 'Missing' (etiket olarak gömülü eksik),586,1.1685178169056212
+kulüp kadro büyüklüğü = 0 (eşleşen kulüp),1938,3.8644838381622764
+kulüp yaş ortalaması = 0,148,0.2951205407884504
+kulüp stadyum koltuğu = 0,49,0.09770882769347344
+yabancı oyuncu yüzdesi < 0 veya > 100,0,0.0
+milli maç = 0 iken milli gol > 0,0,0.0
+en yüksek değer < güncel değer (tutarsız),0,0.0
+sözleşmesi bitmiş ama son sezon ≥ 2025,343,0.6839617938543141
